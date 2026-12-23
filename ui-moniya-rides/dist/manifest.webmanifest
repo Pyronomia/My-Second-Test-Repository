@@ -1,0 +1,17 @@
+{
+  "name": "UIRide — UI to Moniya Train Station",
+  "short_name": "UIRide",
+  "description": "Connect with University of Ibadan students to share Bolt rides to Moniya Train Station (max 4 riders).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#0F5132",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

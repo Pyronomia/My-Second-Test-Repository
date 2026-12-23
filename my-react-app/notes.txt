@@ -1,0 +1,3 @@
+Conditional Rendering: The main idea behind it is to render something based on whether the condition is true or 
+
+Rendering an array. The problem is that when you have an array with multiple items, when they show up on the browser, they are squished together. You'll have to first use a map function to put everything in the array into an li element, then return them in a ul or ol
