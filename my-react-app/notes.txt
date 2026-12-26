@@ -1,3 +1,9 @@
 Conditional Rendering: The main idea behind it is to render something based on whether the condition is true or 
 
-Rendering an array. The problem is that when you have an array with multiple items, when they show up on the browser, they are squished together. You'll have to first use a map function to put everything in the array into an li element, then return them in a ul or ol
+Rendering an array. The problem is that when you have an array with multiple items, when they show up on the browser, they are squished together. You'll have to first use a map function to put everything in the array into an li element, then return them in a ul or 
+
+If each item in your array is an object, React would like a unique key for each list item if you are mapping them to li
+
+When calling a function via an onclick event that has a parameter, don't pass in the function directly into the onclick but rather wrap it in something like an arrow function to stop it from being called even before you clicked it 
+
+What's the reason for the use state hook? Updating an element normally will not update in the browser because react does not recognise it. the use  state hook allows you to change a state using a stateful variable and a setter to change that variable

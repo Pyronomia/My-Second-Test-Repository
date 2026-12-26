@@ -1,7 +1,9 @@
 // import Card from "./Card.jsx";
-// import Button from "./Button.jsx";
+import Button from "./Button.jsx";
 import Student from "./Student.jsx";
 import List from "./List.jsx";
+import MyComponent from "./MyComponent.jsx";
+import Counter from "./Counter.jsx";
 
 // props = read-only properties that are shared components
 //         a parent component can send data to a child component
@@ -9,12 +11,36 @@ import List from "./List.jsx";
 // propTypes = a mechanism that ensures that the passed value is of the correct datatype.
 //          age: propTypes.number
 // conditional rendering = allows you to control what gets rendered in your application based on certain conditions(show,hide or change components)
+// click event = an interaction when a user clicks on a specific element. We can respond to clicks by passing a callback to the Onclick event handler
+// React hook = Special function that allows functional components to use React feautures without writing class components
+// useState() = A React hoook that allows the creation of a stateful variable AND a setter function to update its value in the virtual DOM.[name, setName]
+// onChange = event handler used primarily with form elememts ex. <input>, <textarea>, <select>, <radio>. Triggers a function evry time the value of the input changes
 
 function App() {
+  const fruits = [
+    { id: 1, name: "apple", calories: 98 },
+    { id: 2, name: "orange", calories: 120 },
+    { id: 3, name: "banana", calories: 158 },
+    { id: 4, name: "coconut", calories: 98 },
+    { id: 5, name: "pineapple", calories: 64 },
+  ];
+  const vegetables = [
+    { id: 6, name: "carrot", calories: 98 },
+    { id: 7, name: "celery", calories: 120 },
+    { id: 8, name: "tomato", calories: 158 },
+    { id: 9, name: "potato", calories: 98 },
+    { id: 10, name: "spinnach", calories: 64 },
+  ];
+
   return (
     <>
-      <List />
-      <Student name="Sinmiloluwa" age={18} />
+      {/* <Counter /> */}
+      <MyComponent />
+      {/* {fruits.length > 0 && <List items={vegetables} category="Vegetables" />}{" "} */}
+      {/* this is called
+      shortcircuitng */}
+      {/* {fruits.length > 0 && <List items={fruits} category="Fruits" />} */}
+      {/* <Student name="Sinmiloluwa" age={18} /> */}
       {/* <Button /> */}
       {/* <Card /> */}
       {/* <Card /> */}
