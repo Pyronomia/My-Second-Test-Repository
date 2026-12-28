@@ -4,6 +4,10 @@ import Student from "./Student.jsx";
 import List from "./List.jsx";
 import MyComponent from "./MyComponent.jsx";
 import Counter from "./Counter.jsx";
+import ColorPicker from "./ColorPicker.jsx";
+import MyComponent2 from "./MyComponent2.jsx";
+import MyComponent3 from "./MyComponent3.jsx";
+import MyComponent4 from "./MyComponent4.jsx";
 
 // props = read-only properties that are shared components
 //         a parent component can send data to a child component
@@ -15,7 +19,7 @@ import Counter from "./Counter.jsx";
 // React hook = Special function that allows functional components to use React feautures without writing class components
 // useState() = A React hoook that allows the creation of a stateful variable AND a setter function to update its value in the virtual DOM.[name, setName]
 // onChange = event handler used primarily with form elememts ex. <input>, <textarea>, <select>, <radio>. Triggers a function evry time the value of the input changes
-
+// updater function = A function passed as an argument to setState() usually ex. setYear(year +1). Allows for safe updates based on the previous state. Used with multiple state updates and asynchronous functions. Good practice to use updater functions
 function App() {
   const fruits = [
     { id: 1, name: "apple", calories: 98 },
@@ -35,7 +39,11 @@ function App() {
   return (
     <>
       {/* <Counter /> */}
-      <MyComponent />
+      <MyComponent4 />
+      {/* <MyComponent3 /> */}
+      {/* <MyComponent2 /> */}
+      {/* <MyComponent /> */}
+      {/* <ColorPicker /> */}
       {/* {fruits.length > 0 && <List items={vegetables} category="Vegetables" />}{" "} */}
       {/* this is called
       shortcircuitng */}
