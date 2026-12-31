@@ -8,6 +8,9 @@ import ColorPicker from "./ColorPicker.jsx";
 import MyComponent2 from "./MyComponent2.jsx";
 import MyComponent3 from "./MyComponent3.jsx";
 import MyComponent4 from "./MyComponent4.jsx";
+import MyComponent5 from "./MyComponent5.jsx";
+import ToDoList from "./ToDoList.jsx";
+import DigitalClock from "./DigitalClock.jsx";
 
 // props = read-only properties that are shared components
 //         a parent component can send data to a child component
@@ -20,6 +23,18 @@ import MyComponent4 from "./MyComponent4.jsx";
 // useState() = A React hoook that allows the creation of a stateful variable AND a setter function to update its value in the virtual DOM.[name, setName]
 // onChange = event handler used primarily with form elememts ex. <input>, <textarea>, <select>, <radio>. Triggers a function evry time the value of the input changes
 // updater function = A function passed as an argument to setState() usually ex. setYear(year +1). Allows for safe updates based on the previous state. Used with multiple state updates and asynchronous functions. Good practice to use updater functions
+// useEffect() = React Hook that tells React DO SOME CODE WHEN (pick one): This component re-renders... This component mounts... The state of a value
+// useEffect(function, [dependencies])
+// 1. useEffect(() => {}) Runs after every re-render
+// 2. useEffect(() => {}, []) Runs only on mount
+// 3. useEffect(() => {}, [value]) Runs on mount + when value chnages
+// USES
+// 1 Event Listeners
+// 2 DOM manipulation
+// 3 Subscriptions (real-time updates)
+// 4 Fetching Data from an API
+// 5 Clean up when a component unmounts
+
 function App() {
   const fruits = [
     { id: 1, name: "apple", calories: 98 },
@@ -38,8 +53,12 @@ function App() {
 
   return (
     <>
+      <DigitalClock />
+      {/* <ToDoList />  */}
+      {/* ensure to change the color of the body to gray when this is enableda */}
       {/* <Counter /> */}
-      <MyComponent4 />
+      {/* <MyComponent5 /> */}
+      {/* <MyComponent4 /> */}
       {/* <MyComponent3 /> */}
       {/* <MyComponent2 /> */}
       {/* <MyComponent /> */}

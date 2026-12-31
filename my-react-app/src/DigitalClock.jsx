@@ -1,0 +1,36 @@
+import React, { useState, useEffect } from "react";
+function DigitalClock() {
+  const [time, setTime] = useState(new Date());
+
+  useEffect(() => {
+    const intervalId = setInterval(() => setTime(new Date()), 1000);
+
+    return () => {
+      clearInterval(intervalId);
+    };
+  }, []);
+
+  function formatTime() {
+    let hours = time.getHours();
+    const minutes = time.getMinutes();
+    const seconds = time.getSeconds();
+    const meridium = hours >= 12 ? "PM" : "AM";
+
+    hours = hours % 12 || 12;
+
+    return `${padZero(hours)}:${padZero(minutes)}:${padZero(seconds)} ${meridium}`;
+  }
+
+  function padZero(number) {
+    return (number < 10 ? "0" : "") + number;
+  }
+
+  return (
+    <div className="backdrop-blur-sm w-dvw  px-0 py-10px">
+      <div className="text-white text-[6rem] font-bold font-[monospace] text-center text-shadow-[3px_3px_5px] text-shadow-[hsla(0,0%,0%,0.75)] ">
+        <span>{formatTime()}</span>
+      </div>
+    </div>
+  );
+}
+export default DigitalClock;

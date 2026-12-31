@@ -1,1 +1,8 @@
 @import "tailwindcss";
+body {
+  background: url(./assets/background-png.jpg) center/cover no-repeat fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+}
